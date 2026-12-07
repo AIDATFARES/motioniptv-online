@@ -1,0 +1,54 @@
+/* Motion IPTV design tokens: aubergine-black theme, plum main colour, soft olive accent, solid fills, soft corners */
+:root {
+  --bg: #1a0f1d;
+  --bg-2: #20132a;
+  --bg-3: #2a1a36;
+  --panel: #261630;
+  --panel-2: #2f1c3a;
+  --surface: rgba(47, 28, 58, 0.7);
+  --surface-2: rgba(58, 36, 70, 0.75);
+  --border: rgba(240, 225, 245, 0.13);
+  --border-strong: rgba(240, 225, 245, 0.26);
+
+  --text: #f3eaf5;
+  --text-2: #d6c5db;
+  --muted: #ad98b5;
+
+  --c1: #7a3a86;        /* crimson */
+  --c1-deep: #7a3a86;
+  --c2: #b5c26a;        /* champagne gold */
+  --c3: #d9b8e0;        /* warm light */
+  --c3-soft: #3a2346;
+  --ink: #1a0f1d;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --danger: #ff9aa8;
+  --warn: #fbbf24;
+
+  --grad: #7a3a86;
+  --grad-warm: #b5c26a;
+  --grad-text: #d9b8e0;
+  --shadow: 0 8px 22px -14px rgba(0, 0, 0, 0.7);
+  --glow: none;
+  --lift: 0 10px 24px -16px rgba(0, 0, 0, 0.7);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 4px;
+  --r-sm: 8px;
+  --r: 12px;
+  --r-lg: 16px;
+  --r-pill: 999px;
+
+  --container: 1200px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 0.65s;
+  --dur-fast: 0.2s;
+
+  color-scheme: dark;
+}
